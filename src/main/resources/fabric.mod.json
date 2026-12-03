@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "desa",
+  "version": "${version}",
+  "name": "Desa Kerajaan",
+  "description": "Desa dengan petani, peternak, penjaga, penambang, pemburu, serta raja dan penjaga kerajaan di kastil.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["desa.DesaMod"],
+    "client": ["desa.DesaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

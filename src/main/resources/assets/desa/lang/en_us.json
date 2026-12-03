@@ -1,0 +1,16 @@
+{
+  "entity.desa.farmer": "Petani",
+  "entity.desa.rancher": "Peternak",
+  "entity.desa.guard": "Penjaga Desa",
+  "entity.desa.miner": "Penambang",
+  "entity.desa.hunter": "Pemburu",
+  "entity.desa.king": "Raja",
+  "entity.desa.royal_guard": "Penjaga Kerajaan",
+  "item.desa.farmer_spawn_egg": "Telur Spawn Petani",
+  "item.desa.rancher_spawn_egg": "Telur Spawn Peternak",
+  "item.desa.guard_spawn_egg": "Telur Spawn Penjaga Desa",
+  "item.desa.miner_spawn_egg": "Telur Spawn Penambang",
+  "item.desa.hunter_spawn_egg": "Telur Spawn Pemburu",
+  "item.desa.king_spawn_egg": "Telur Spawn Raja",
+  "item.desa.royal_guard_spawn_egg": "Telur Spawn Penjaga Kerajaan"
+}
